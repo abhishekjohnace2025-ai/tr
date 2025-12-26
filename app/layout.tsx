@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import SideBar from "./components/SideBar";
+import { Analytics } from "./components/Analytics";
 
 
 const geistSans = Geist({
@@ -33,6 +34,7 @@ export default function RootLayout({
           <SideBar />
           <main className="flex-1 overflow-y-auto p-8">
             {children}
+               <Analytics />
           </main>
         </div>
       </body>
